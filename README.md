@@ -35,17 +35,12 @@ I enjoy learning new technologies and building practical projects to improve my 
 **🤖 AI & Machine Learning**
 - Artificial Intelligence
 - Machine Learning
-- Scikit-learn
 
 **⚙️ Frameworks & Tools**
 - Streamlit
 - VS Code
 - Git
 - GitHub
-
-**📚 Currently Learning**
-- Generative AI
-- Deep Learning
 
 ---
 
