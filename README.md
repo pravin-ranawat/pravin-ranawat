@@ -52,7 +52,6 @@ I enjoy learning new technologies and building practical projects to improve my 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </p>
----
 
 ## 🚀 Featured Project
 
@@ -76,6 +75,11 @@ I enjoy learning new technologies and building practical projects to improve my 
 - Generative AI
 - Git & GitHub
 
+---
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pravin-ranawat&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pravin-ranawat&layout=compact&theme=tokyonight)
 ---
 
 ## 🎯 My Goals
