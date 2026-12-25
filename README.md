@@ -99,6 +99,7 @@ I enjoy learning new technologies and building practical projects to improve my 
 - 📍 Location: Ahmedabad, Gujarat, India
 - 💻 GitHub: [Pravin Ranawat](https://github.com/pravin-ranawat)
 - 📧 Email: pravinranawat2@gmail.com
+- 💼 LinkedIn: [https://www.linkedin.com/in/ranavat-pravin-3bb7642a0](https://www.linkedin.com/in/ranavat-pravin-3bb7642a0)
 
 ---
 
