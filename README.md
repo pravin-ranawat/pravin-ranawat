@@ -75,13 +75,6 @@ I enjoy learning new technologies and building practical projects to improve my 
 - Generative AI
 - Git & GitHub
 
----
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pravin-ranawat&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pravin-ranawat&layout=compact&theme=tokyonight)
----
-
 ## 🎯 My Goals
 
 - Improve my Python programming skills.
