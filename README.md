@@ -92,6 +92,14 @@ I enjoy learning new technologies and building practical projects to improve my 
 
 ---
 
-### 🤝 Let's Connect
+---
 
-Thanks for visiting my GitHub profile! 
+## 🤝 Connect With Me
+
+- 📍 Location: Ahmedabad, Gujarat, India
+- 💻 GitHub: [Pravin Ranawat](https://github.com/pravin-ranawat)
+- 📧 Email: pravinranawat2@gmail.com
+
+---
+
+⭐ Thanks for visiting my GitHub Profile!
