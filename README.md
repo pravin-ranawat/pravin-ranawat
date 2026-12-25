@@ -24,20 +24,28 @@ I enjoy learning new technologies and building practical projects to improve my 
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+**💻 Programming Languages**
 - Python
 
-**Libraries & Technologies**
+**📊 Data Analysis**
 - NumPy
 - Pandas
+- Data Analysis
+
+**🤖 AI & Machine Learning**
 - Artificial Intelligence
 - Machine Learning
+- Scikit-learn
 
-**Tools**
+**⚙️ Frameworks & Tools**
+- Streamlit
 - VS Code
 - Git
 - GitHub
-- Streamlit
+
+**📚 Currently Learning**
+- Generative AI
+- Deep Learning
 
 ---
 
